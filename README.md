@@ -2,6 +2,8 @@
 
 A Fabric mod for Minecraft 1.21 that adds ametrine as a new gem, along with a chisel for reshaping blocks.
 
+**[Portfolio write-up](https://dashdamirovmurad.com/projects.html#ametrine_mod)** on my website.
+
 ![Ametrine blocks in game](docs/ametrine-build.jpg)
 
 ## Content
